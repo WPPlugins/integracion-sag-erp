@@ -1,0 +1,20 @@
+SAG ERP Integration for WooCommerce
+Copyright (c) the plugin's copyright holder (SAG ERP, subject to rights verification).
+
+This program is free software; you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation; either version 2 of the License, or (at your
+option) any later version.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+The complete GPLv2 license text is available at:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+Versión 1.7.3
+- Se muestra en el diagnóstico del pedido una síntesis segura de la respuesta HTTP de SAG.
+- No se almacenan tokens ni respuestas completas ni el JSON de solicitud.
+- Se retira la lista visible de alias; se conservan los alias previamente almacenados.
+- Un error de SAG no reintenta el documento automáticamente; requiere conciliación.

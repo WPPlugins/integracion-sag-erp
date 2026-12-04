@@ -1,0 +1,27 @@
+Integración SAG ERP — version 1.7.8
+
+Before updating
+1. Back up your WordPress files and database.
+2. If you still have an older plugin installed under the folder `woocommerce-integracion-erp`, deactivate it first. Never run two versions of this integration simultaneously.
+
+Update from version 1.7.7 (same plugin directory)
+1. In WordPress administration, go to Plugins > Add New Plugin > Upload Plugin.
+2. Upload the version 1.7.8 ZIP and choose to replace the existing plugin when prompted.
+3. Ensure only one Integración SAG ERP plugin is active.
+4. Open WooCommerce > Integración SAG and verify your saved company settings, token status and endpoint.
+5. With sending disabled when appropriate, preview a test order and confirm that amounts, physical units, taxes, dates and observations are correct.
+6. Check any previous uncertain transmissions with SAG before trying to resend them.
+
+What changed in version 1.7.8
+* English readme description and detailed installation and setup steps.
+* Clear information about the externally hosted SAG API, the company's official published privacy policy and implementation support at ventas@pya.com.co.
+* A clearer PHP header description and improved WordPress privacy-policy suggestion.
+* The plugin functions, invoice JSON structure, order status hooks, endpoint, settings keys, and historical sent/uncertain flags have not been changed.
+
+Third-party service and privacy
+SAG API information: https://pya.com.co/api/
+Official P&A privacy policy: https://pya.com.co/politica-de-privacidad/
+Service terms are governed by the merchant's SAG API service agreement with P&A. For the applicable service conditions and implementation help, contact ventas@pya.com.co.
+
+Important for WordPress.org publication
+Run Plugin Check and test the plugin on your own WordPress/WooCommerce staging site. The publisher must verify the advertised compatibility versions and should provide a public terms-of-service URL if WordPress.org reviewers specifically require one. Do not use an unrelated provider's legal terms.
